@@ -24,8 +24,9 @@
                               Stroke="{DynamicResource TextSecondary}"/>
                     </AutoCompleteBox.InnerLeftContent>
                 </AutoCompleteBox>
-                          
-                <Button Classes="BaseBtn" Margin="8,0,0,0" Grid.Column="1">
+                         
+                <!-- CREATE NEW -->
+                <Button Classes="BaseBtn" Margin="8,0,0,0" Grid.Column="1" Click="NewInstallation_Click">
                     <StackPanel Orientation="Horizontal" Spacing="5">
                         <Path Data="{StaticResource PlusIcon}" Classes="BaseIcon"/>
                         <TextBlock Text="Create New" VerticalAlignment="Center"/>
