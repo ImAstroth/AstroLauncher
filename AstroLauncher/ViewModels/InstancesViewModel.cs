@@ -1,3 +1,4 @@
+using AstroLauncher.JSON;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Data;
@@ -25,5 +26,10 @@ public partial class InstancesViewModel : ViewModelBase
     private void OpenMinecraftFolder()
     {
         Managers.FolderBtnManager.OpenMinecraftFolder();
+    }
+    
+    public void AddInstallation(NewInstallation data)
+    {
+        //TODO: create the instance, add it to collection, save it
     }
 }
