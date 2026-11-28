@@ -1,7 +1,7 @@
 <Styles xmlns="https://github.com/avaloniaui"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
     
-    <Style Selector="Button.BaseBtn">
+        <Style Selector="Button.BaseBtn">
         <Setter Property="Background" Value="{DynamicResource AccentColor}"/>
         <Setter Property="Foreground" Value="{DynamicResource TextPrimary}"/>
         <Setter Property="HorizontalContentAlignment" Value="Center"/>
@@ -9,12 +9,55 @@
         <Setter Property="FontWeight" Value="SemiBold"/>
         <Setter Property="CornerRadius" Value="8"/>
         <Setter Property="Padding" Value="5"/>
+        <Setter Property="RenderTransform" Value="none"/>
         <Setter Property="Transitions">
             <Transitions>
-                <BrushTransition Property="Background" Duration="0:0:0.15"/>
-                <TransformOperationsTransition Property="RenderTransform" Duration="0:0:0.075" Easing="CubicEaseOut"/>
+                <TransformOperationsTransition Property="RenderTransform" Duration="0:0:0.1" Easing="CubicEaseOut"/>
             </Transitions>
         </Setter>
+        <Setter Property="Template">
+            <ControlTemplate>
+                <Panel>
+                    <Border Background="{TemplateBinding Background}"
+                            CornerRadius="{TemplateBinding CornerRadius}"/>
+
+                    <Border Name="Overlay"
+                            Background="Black"
+                            Opacity="0"
+                            IsHitTestVisible="False"
+                            CornerRadius="{TemplateBinding CornerRadius}">
+                        <Border.Transitions>
+                            <Transitions>
+                                <DoubleTransition Property="Opacity" Duration="0:0:0.15"/>
+                            </Transitions>
+                        </Border.Transitions>
+                    </Border>
+                    
+                    <ContentPresenter Name="ContentHost"
+                                      Content="{TemplateBinding Content}"
+                                      ContentTemplate="{TemplateBinding ContentTemplate}"
+                                      Padding="{TemplateBinding Padding}"
+                                      HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                      VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}"/>
+                </Panel>
+            </ControlTemplate>
+        </Setter>
+    </Style>
+
+    <Style Selector="Button.BaseBtn:pointerover /template/ Border#Overlay">
+        <Setter Property="Opacity" Value="0.12"/>
+    </Style>
+
+    <Style Selector="Button.BaseBtn:pressed">
+        <Setter Property="RenderTransform" Value="scale(0.9)"/>
+    </Style>
+    
+    <Style Selector="Button.BaseBtn:pressed /template/ Border#Overlay">
+        <Setter Property="Opacity" Value="0.22"/>
+    </Style>
+
+    <Style Selector="Button.BaseBtn:disabled">
+        <Setter Property="Opacity" Value="0.5"/>
     </Style>
     
     <Style Selector="ToggleButton.SecondaryBtn">
