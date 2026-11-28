@@ -1,9 +1,44 @@
 <Window xmlns="https://github.com/avaloniaui"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        xmlns:controls="using:AstroLauncher.Controls"
+        xmlns:vm="using:AstroLauncher.ViewModels.Dialogs"
         x:Class="AstroLauncher.Views.Dialogs.CreateInstallationWindow"
-        Title="CreateInstallationWindow">
-    Welcome to Avalonia!
+        x:DataType="vm:CreateInstallationViewModel"
+        x:CompileBindings="True"
+        Title="New installation"
+        Width="480" Height="340"
+        CanResize="False"
+        WindowStartupLocation="CenterOwner">
+
+    <DockPanel Margin="10">
+        <!-- Buttons pinned to the bottom -->
+        <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal"
+                    Spacing="8" HorizontalAlignment="Right" Margin="15,10">
+            <Button Classes="BaseBtn" Content="Cancel" Click="Cancel_Click"/>
+            <Button Classes="BaseBtn" Content="Create" Click="Create_Click"
+                    IsEnabled="{Binding CanCreate}"/>
+        </StackPanel>
+
+        <StackPanel>
+            <controls:SettingItem Header="Name" Description="How it appears in the launcher">
+                <controls:SettingItem.ActionContent>
+                    <TextBox Width="180" Watermark="My modpack" Text="{Binding Name}"/>
+                </controls:SettingItem.ActionContent>
+            </controls:SettingItem>
+
+            <controls:SettingItem Header="Minecraft version">
+                <controls:SettingItem.ActionContent>
+                    <ComboBox Width="180"
+                              ItemsSource="{Binding Versions}"
+                              SelectedItem="{Binding SelectedVersion}"/>
+                </controls:SettingItem.ActionContent>
+            </controls:SettingItem>
+
+            <controls:SettingItem Header="Java arguments" Description="Optional">
+                <controls:SettingItem.LowerContent>
+                    <TextBox Text="{Binding JavaArguments}"/>
+                </controls:SettingItem.LowerContent>
+            </controls:SettingItem>
+        </StackPanel>
+    </DockPanel>
 </Window>
