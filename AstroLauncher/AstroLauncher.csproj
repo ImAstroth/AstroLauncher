@@ -57,6 +57,7 @@
     </ItemGroup>
 
     <ItemGroup>
+      <Folder Include="ViewModels\Dialogs\" />
       <Folder Include="\Assets\Images" />
       <Folder Include="\Assets\Fonts\*"/>
     </ItemGroup>

@@ -15,6 +15,7 @@
         <entry key="AstroLauncher/Styles/SettingsItem.axaml" value="AstroLauncher/AstroLauncher.csproj" />
         <entry key="AstroLauncher/Styles/SettingsStyles.axaml" value="AstroLauncher/AstroLauncher.csproj" />
         <entry key="AstroLauncher/Styles/TextBoxStyles.axaml" value="AstroLauncher/AstroLauncher.csproj" />
+        <entry key="AstroLauncher/Views/Dialogs/CreateInstallationWindow.axaml" value="AstroLauncher/AstroLauncher.csproj" />
         <entry key="AstroLauncher/Views/DiscoverView.axaml" value="AstroLauncher/AstroLauncher.csproj" />
         <entry key="AstroLauncher/Views/HomeView.axaml" value="AstroLauncher/AstroLauncher.csproj" />
         <entry key="AstroLauncher/Views/InstancesView.axaml" value="AstroLauncher/AstroLauncher.csproj" />
