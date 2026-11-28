@@ -15,13 +15,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2518758b-660a-4585-82c2-63a87ce1f6b7" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/AstroLauncher/JSON/NewInstallation.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/AstroLauncher/ViewModels/Dialogs/CreateInstallationViewModel.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.AstroLauncher/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.AstroLauncher/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AstroLauncher/Styles/Colors.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/Styles/Colors.axaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AstroLauncher/Styles/OtherStyles.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/Styles/OtherStyles.axaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AstroLauncher/ViewModels/SettingsPageViewModels/GeneralViewModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/ViewModels/SettingsPageViewModels/GeneralViewModel.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AstroLauncher/Views/SettingsPageViews/GeneralView.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/Views/SettingsPageViews/GeneralView.axaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AstroLauncher/Views/SettingsPageViews/GeneralView.axaml.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/Views/SettingsPageViews/GeneralView.axaml.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AstroLauncher/Views/SettingsView.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/Views/SettingsView.axaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AstroLauncher/AstroLauncher.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/AstroLauncher.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AstroLauncher/ViewModels/InstancesViewModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/ViewModels/InstancesViewModel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AstroLauncher/Views/Dialogs/CreateInstallationWindow.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/Views/Dialogs/CreateInstallationWindow.axaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AstroLauncher/Views/Dialogs/CreateInstallationWindow.axaml.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/Views/Dialogs/CreateInstallationWindow.axaml.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AstroLauncher/Views/InstancesView.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/Views/InstancesView.axaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AstroLauncher/Views/InstancesView.axaml.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/Views/InstancesView.axaml.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,14 +57,18 @@
 }</component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/AstroLauncher/Assets/Icons.axaml" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/AstroLauncher/JSON/NewInstallation.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AstroLauncher/Styles/SettingsStyles.axaml" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AstroLauncher/Utils/ViewTypeToBoolConverter.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/AstroLauncher/ViewModels/Dialogs/CreateInstallationViewModel.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AstroLauncher/ViewModels/InstancesViewModel.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AstroLauncher/ViewModels/SettingsPageViewModels/GeneralViewModel.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AstroLauncher/ViewModels/SettingsPageViewModels/LauncherViewModel.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AstroLauncher/ViewModels/SettingsPageViewModels/PrivacyAndSecurityViewModel.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AstroLauncher/ViewModels/SettingsViewModel.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AstroLauncher/ViewModels/ViewModelBase.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/AstroLauncher/Views/Dialogs/CreateInstallationWindow.axaml" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/AstroLauncher/Views/Dialogs/CreateInstallationWindow.axaml.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AstroLauncher/Views/DiscoverView.axaml" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AstroLauncher/Views/DiscoverView.axaml.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AstroLauncher/Views/InstancesView.axaml" root0="FORCE_HIGHLIGHTING" />
@@ -71,8 +77,6 @@
     <setting file="file://$PROJECT_DIR$/AstroLauncher/Views/SettingsPageViews/GeneralView.axaml.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AstroLauncher/Views/SettingsPageViews/LauncherView.axaml" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AstroLauncher/Views/SettingsPageViews/LauncherView.axaml.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/AstroLauncher/Views/SettingsPageViews/PrivacyAndSecurity.axaml" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/AstroLauncher/Views/SettingsPageViews/PrivacyAndSecurity.axaml.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AstroLauncher/Views/SettingsView.axaml" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AstroLauncher/Views/SettingsView.axaml.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file:///var/folders/9s/8cdv544s6xjbcsmsh7dkj0180000gp/T/SourceGeneratedDocuments/77BF9F574EDA5D8D1BFD92E3/CommunityToolkit.Mvvm.SourceGenerators/CommunityToolkit.Mvvm.SourceGenerators.ObservablePropertyGenerator/AstroLauncher.ViewModels.SettingsViewModel.g.cs" root0="FORCE_HIGHLIGHTING" />
@@ -80,61 +84,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.00000510385817" />
-      <entry key="MS500" value="1.0999572161124365" />
-      <entry key="S2" value="2.0948180928199207" />
-      <entry key="S5" value="3.238472278614936" />
-      <entry key="S10" value="5.1068467890222875" />
-      <entry key="S30" value="11.348421722485082" />
-      <entry key="S60" value="18.366471004018763" />
-      <entry key="M2" value="28.248009459038784" />
-      <entry key="M5" value="47.45732218975873" />
-      <entry key="M10" value="75.25151334277005" />
-      <entry key="M15" value="104.35869955272327" />
-      <entry key="M30" value="200.1874894823196" />
-      <entry key="H1" value="369.8807734826714" />
-      <entry key="H2" value="565.2830989971807" />
-      <entry key="H4" value="722.6114192462504" />
-      <entry key="D1" value="902.2498464868311" />
-      <entry key="W1" value="938.7350148379771" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="7.208576583321223E-91" />
+      <entry key="S2" value="5.930428645203465E-23" />
+      <entry key="S5" value="4.1414530063594565E-9" />
+      <entry key="S10" value="2.5098252060096947E-4" />
+      <entry key="S30" value="0.5614636430887952" />
+      <entry key="S60" value="4.121112502833187" />
+      <entry key="M2" value="11.482401072638538" />
+      <entry key="M5" value="25.304419278052706" />
+      <entry key="M10" value="49.203479950554616" />
+      <entry key="M15" value="76.82101011010833" />
+      <entry key="M30" value="168.33795758021157" />
+      <entry key="H1" value="342.97405901908513" />
+      <entry key="H2" value="566.8398708371577" />
+      <entry key="H4" value="761.6481009284279" />
+      <entry key="D1" value="997.1421007511611" />
+      <entry key="W1" value="1046.4800386066977" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.1586756118276191E-256" />
-      <entry key="S2" value="1.494395711016833E-64" />
-      <entry key="S5" value="4.39207250612978E-26" />
-      <entry key="S10" value="2.968333445284359E-13" />
-      <entry key="S30" value="1.414553382944742E-4" />
-      <entry key="S60" value="0.030410636511370673" />
-      <entry key="M2" value="0.5476415940184541" />
-      <entry key="M5" value="3.9111869089980758" />
-      <entry key="M10" value="8.467844555999292" />
-      <entry key="M15" value="11.57413000733782" />
-      <entry key="M30" value="18.816067234756275" />
-      <entry key="H1" value="31.14166337659924" />
-      <entry key="H2" value="46.50687673712784" />
-      <entry key="H4" value="59.619375809108156" />
-      <entry key="D1" value="75.20842695873384" />
-      <entry key="W1" value="78.44255210230017" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0000000000000007" />
+      <entry key="S60" value="1.000000026634963" />
+      <entry key="M2" value="1.0001694199358047" />
+      <entry key="M5" value="1.0717358729339235" />
+      <entry key="M10" value="2.0436955650807347" />
+      <entry key="M15" value="3.8494204180803955" />
+      <entry key="M30" value="10.368143511647606" />
+      <entry key="H1" value="23.055667817159208" />
+      <entry key="H2" value="40.33424631163356" />
+      <entry key="H4" value="56.15336611364156" />
+      <entry key="D1" value="76.01660699729553" />
+      <entry key="W1" value="80.26384216208339" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8010730412421833" />
-      <entry key="MS500" value="1.047792957248815" />
-      <entry key="S2" value="2.062163912193645" />
-      <entry key="S5" value="3.217967724587349" />
-      <entry key="S10" value="5.091987600083788" />
-      <entry key="S30" value="11.338455672690532" />
-      <entry key="S60" value="18.387595521564588" />
-      <entry key="M2" value="28.78235910378222" />
-      <entry key="M5" value="51.34584033161623" />
-      <entry key="M10" value="83.69611765692449" />
-      <entry key="M15" value="115.91143135015432" />
-      <entry key="M30" value="218.98540538253948" />
-      <entry key="H1" value="401.0068627106736" />
-      <entry key="H2" value="611.7781141122978" />
-      <entry key="H4" value="782.2231167647996" />
-      <entry key="D1" value="977.456645911548" />
-      <entry key="W1" value="1017.1773240995191" />
+      <entry key="MS100" value="1.244377969843699E-8" />
+      <entry key="MS500" value="0.02624160915450438" />
+      <entry key="S2" value="0.4024830688105609" />
+      <entry key="S5" value="0.6948627789460258" />
+      <entry key="S10" value="0.833835131979903" />
+      <entry key="S30" value="1.5024802379240365" />
+      <entry key="S60" value="5.090802714875311" />
+      <entry key="M2" value="12.466858880586422" />
+      <entry key="M5" value="26.368958425752304" />
+      <entry key="M10" value="51.24063717806974" />
+      <entry key="M15" value="80.66260580404278" />
+      <entry key="M30" value="178.69572713221146" />
+      <entry key="H1" value="366.0180178432571" />
+      <entry key="H2" value="607.1637439368477" />
+      <entry key="H4" value="817.7941931814063" />
+      <entry key="D1" value="1073.1570558868175" />
+      <entry key="W1" value="1126.7436313167652" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -706,16 +710,6 @@
   <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
-    <MESSAGE value="fix: added more variables for settings" />
-    <MESSAGE value="feat: added &quot;PERFORMANCE&quot; part of settings" />
-    <MESSAGE value="fix: added binding connections" />
-    <MESSAGE value="fix: removed" />
-    <MESSAGE value="added max downloads settings" />
-    <MESSAGE value="added &quot;throttle download&quot; setting" />
-    <MESSAGE value="fix: added a check to see if templete has an icon" />
-    <MESSAGE value="added a divider" />
-    <MESSAGE value="added new settings part" />
-    <MESSAGE value="added new style for Sliders" />
     <MESSAGE value="added a new icon" />
     <MESSAGE value="feat: added new settings page" />
     <MESSAGE value="fix: set icon to match" />
@@ -731,7 +725,17 @@
     <MESSAGE value="added accent color switcher" />
     <MESSAGE value="added style for accent color switches" />
     <MESSAGE value="changed margins of settings siderbar" />
-    <option name="LAST_COMMIT_MESSAGE" value="changed margins of settings siderbar" />
+    <MESSAGE value="changed light colors to mirror dark" />
+    <MESSAGE value="added ring fading to border" />
+    <MESSAGE value="added theme changing" />
+    <MESSAGE value="added theme changing mehtod" />
+    <MESSAGE value="added theme changing method" />
+    <MESSAGE value="changed colors to be DYNAMICRESOURCE" />
+    <MESSAGE value="added more customization" />
+    <MESSAGE value="added dark overlay to buttons when hovered" />
+    <MESSAGE value="addeed 2 new files for windows" />
+    <MESSAGE value="added 2 new subdirectories to Views and ViewModels" />
+    <option name="LAST_COMMIT_MESSAGE" value="added 2 new subdirectories to Views and ViewModels" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
