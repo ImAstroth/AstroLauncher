@@ -14,7 +14,12 @@
     <configurations />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2518758b-660a-4585-82c2-63a87ce1f6b7" name="Changes" comment="" />
+    <list default="true" id="2518758b-660a-4585-82c2-63a87ce1f6b7" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.AstroLauncher/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.AstroLauncher/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AstroLauncher/App.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/App.axaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AstroLauncher/MainWindow.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/MainWindow.axaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AstroLauncher/Styles/ButtonStyles.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/Styles/ButtonStyles.axaml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -74,61 +79,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0120082392904066" />
-      <entry key="MS500" value="1.5107579123641373" />
-      <entry key="S2" value="3.2031636213708614" />
-      <entry key="S5" value="5.409662197788736" />
-      <entry key="S10" value="7.132655972394257" />
-      <entry key="S30" value="9.348734655422696" />
-      <entry key="S60" value="12.247897943492479" />
-      <entry key="M2" value="20.9879250283789" />
-      <entry key="M5" value="45.0511589929229" />
-      <entry key="M10" value="73.62089357295598" />
-      <entry key="M15" value="100.16200249460061" />
-      <entry key="M30" value="183.1826731646959" />
-      <entry key="H1" value="355.2379527460954" />
-      <entry key="H2" value="630.1902709237653" />
-      <entry key="H4" value="920.9359149941297" />
-      <entry key="D1" value="1331.7375288824144" />
-      <entry key="W1" value="1425.5400167123096" />
+      <entry key="MS100" value="1.0222508252487181" />
+      <entry key="MS500" value="1.5340690205126362" />
+      <entry key="S2" value="4.046428015673482" />
+      <entry key="S5" value="7.62902057450613" />
+      <entry key="S10" value="10.476999230660264" />
+      <entry key="S30" value="16.581818413390266" />
+      <entry key="S60" value="21.934484242207542" />
+      <entry key="M2" value="29.838764256765767" />
+      <entry key="M5" value="52.857158692364074" />
+      <entry key="M10" value="83.85465893623656" />
+      <entry key="M15" value="111.74622644343887" />
+      <entry key="M30" value="195.92442485861116" />
+      <entry key="H1" value="368.3022217315093" />
+      <entry key="H2" value="645.1675669920412" />
+      <entry key="H4" value="940.180170861564" />
+      <entry key="D1" value="1359.8934226427518" />
+      <entry key="W1" value="1456.1047965751354" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="7.998372099954862E-171" />
-      <entry key="MS500" value="1.0218094967906812E-34" />
-      <entry key="S2" value="4.726916688186675E-9" />
-      <entry key="S5" value="6.994577060066969E-4" />
-      <entry key="S10" value="0.03731860051302072" />
-      <entry key="S30" value="0.5349678347895399" />
-      <entry key="S60" value="1.1658865843303576" />
-      <entry key="M2" value="2.189551188596319" />
-      <entry key="M5" value="4.280135688483257" />
-      <entry key="M10" value="7.167122719129343" />
-      <entry key="M15" value="10.557131505699926" />
-      <entry key="M30" value="21.346323105501483" />
-      <entry key="H1" value="39.664696731469526" />
-      <entry key="H2" value="64.9031105549877" />
-      <entry key="H4" value="90.46037117117848" />
-      <entry key="D1" value="126.3431424156943" />
-      <entry key="W1" value="134.55727130604305" />
+      <entry key="MS100" value="8.637539843259205E-47" />
+      <entry key="MS500" value="6.210888141229923E-10" />
+      <entry key="S2" value="0.006680725761695996" />
+      <entry key="S5" value="0.2058812045367377" />
+      <entry key="S10" value="0.7149554254683578" />
+      <entry key="S30" value="1.8041979371552197" />
+      <entry key="S60" value="2.3693941587748144" />
+      <entry key="M2" value="3.1044642866527754" />
+      <entry key="M5" value="5.163411892924195" />
+      <entry key="M10" value="8.195375626893881" />
+      <entry key="M15" value="11.551899077231093" />
+      <entry key="M30" value="22.244740876488553" />
+      <entry key="H1" value="40.67411170640476" />
+      <entry key="H2" value="66.25801634496867" />
+      <entry key="H4" value="92.30792137991828" />
+      <entry key="D1" value="129.07366807725" />
+      <entry key="W1" value="137.51623987997425" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9315481557439121" />
-      <entry key="MS500" value="1.488895193065042" />
-      <entry key="S2" value="3.193618684825699" />
-      <entry key="S5" value="5.403821505548578" />
-      <entry key="S10" value="7.155913871413405" />
-      <entry key="S30" value="9.824687427800862" />
-      <entry key="S60" value="13.35110009476546" />
-      <entry key="M2" value="23.12443169313963" />
-      <entry key="M5" value="49.29526004149364" />
-      <entry key="M10" value="80.76185537237419" />
-      <entry key="M15" value="110.69571865025134" />
-      <entry key="M30" value="204.50769469659406" />
-      <entry key="H1" value="394.8834841767883" />
-      <entry key="H2" value="695.0776357582322" />
-      <entry key="H4" value="1011.3852002106993" />
-      <entry key="D1" value="1458.07805823195" />
-      <entry key="W1" value="1560.096889482599" />
+      <entry key="MS100" value="0.9937055105178763" />
+      <entry key="MS500" value="1.5226095918126723" />
+      <entry key="S2" value="4.041999614502556" />
+      <entry key="S5" value="7.805136988534391" />
+      <entry key="S10" value="11.132218655495297" />
+      <entry key="S30" value="18.310939560788764" />
+      <entry key="S60" value="24.24579003493526" />
+      <entry key="M2" value="32.89803685803566" />
+      <entry key="M5" value="57.9857830707459" />
+      <entry key="M10" value="92.02282090002423" />
+      <entry key="M15" value="123.27365708971944" />
+      <entry key="M30" value="218.147204888284" />
+      <entry key="H1" value="408.9567488859122" />
+      <entry key="H2" value="711.4095453590064" />
+      <entry key="H4" value="1032.476801629401" />
+      <entry key="D1" value="1488.9644255506178" />
+      <entry key="W1" value="1593.6206298007037" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -700,8 +705,6 @@
   <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
-    <MESSAGE value="added new function to add new installation" />
-    <MESSAGE value="added new function to create new installation" />
     <MESSAGE value="connected function to the &quot;create new&quot; button" />
     <MESSAGE value="added new class to save installation settings" />
     <MESSAGE value="added a window to create new instances" />
@@ -725,7 +728,9 @@
     <MESSAGE value="fix: set foreground of control btn to be TextPrimary" />
     <MESSAGE value="fix: positioned control btns in the center vertically" />
     <MESSAGE value="feat: removed default OS control buttons" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: removed default OS control buttons" />
+    <MESSAGE value="feat: added 2 more icons for control buttons" />
+    <MESSAGE value="fix: changed control buttons icons to match new ones" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix: changed control buttons icons to match new ones" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
