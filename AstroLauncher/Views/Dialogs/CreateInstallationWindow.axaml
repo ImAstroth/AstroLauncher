@@ -22,7 +22,7 @@
         <StackPanel>
             <controls:SettingItem Header="Name" Description="How it appears in the launcher">
                 <controls:SettingItem.ActionContent>
-                    <TextBox Width="180" Watermark="My modpack" Text="{Binding Name}"/>
+                    <TextBox Width="180" PlaceholderText="My modpack" Text="{Binding Name}"/>
                 </controls:SettingItem.ActionContent>
             </controls:SettingItem>
 

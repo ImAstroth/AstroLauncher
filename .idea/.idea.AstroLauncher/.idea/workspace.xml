@@ -15,15 +15,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2518758b-660a-4585-82c2-63a87ce1f6b7" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/AstroLauncher/JSON/NewInstallation.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AstroLauncher/ViewModels/Dialogs/CreateInstallationViewModel.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.AstroLauncher/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.AstroLauncher/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AstroLauncher/AstroLauncher.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/AstroLauncher.csproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AstroLauncher/ViewModels/InstancesViewModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/ViewModels/InstancesViewModel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AstroLauncher/MainWindow.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/MainWindow.axaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AstroLauncher/Utils/MinecraftControls/MinecraftActions.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/Utils/MinecraftControls/MinecraftActions.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AstroLauncher/ViewModels/Dialogs/CreateInstallationViewModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/ViewModels/Dialogs/CreateInstallationViewModel.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/AstroLauncher/Views/Dialogs/CreateInstallationWindow.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/Views/Dialogs/CreateInstallationWindow.axaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AstroLauncher/Views/Dialogs/CreateInstallationWindow.axaml.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/Views/Dialogs/CreateInstallationWindow.axaml.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AstroLauncher/Views/InstancesView.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/Views/InstancesView.axaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AstroLauncher/Views/InstancesView.axaml.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/Views/InstancesView.axaml.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -84,61 +80,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="7.208576583321223E-91" />
-      <entry key="S2" value="5.930428645203465E-23" />
-      <entry key="S5" value="4.1414530063594565E-9" />
-      <entry key="S10" value="2.5098252060096947E-4" />
-      <entry key="S30" value="0.5614636430887952" />
-      <entry key="S60" value="4.121112502833187" />
-      <entry key="M2" value="11.482401072638538" />
-      <entry key="M5" value="25.304419278052706" />
-      <entry key="M10" value="49.203479950554616" />
-      <entry key="M15" value="76.82101011010833" />
-      <entry key="M30" value="168.33795758021157" />
-      <entry key="H1" value="342.97405901908513" />
-      <entry key="H2" value="566.8398708371577" />
-      <entry key="H4" value="761.6481009284279" />
-      <entry key="D1" value="997.1421007511611" />
-      <entry key="W1" value="1046.4800386066977" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000060174" />
+      <entry key="S2" value="1.0015857639487524" />
+      <entry key="S5" value="1.0914812309077786" />
+      <entry key="S10" value="1.4436978304222357" />
+      <entry key="S30" value="2.5154047927073018" />
+      <entry key="S60" value="3.139040940590704" />
+      <entry key="M2" value="4.05772247741009" />
+      <entry key="M5" value="14.62505928136398" />
+      <entry key="M10" value="45.02902060297902" />
+      <entry key="M15" value="76.05979186477077" />
+      <entry key="M30" value="168.03707084299108" />
+      <entry key="H1" value="344.76071066807776" />
+      <entry key="H2" value="591.4101464724055" />
+      <entry key="H4" value="822.1556382319366" />
+      <entry key="D1" value="1117.1845751981698" />
+      <entry key="W1" value="1180.929492886463" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000000000000007" />
-      <entry key="S60" value="1.000000026634963" />
-      <entry key="M2" value="1.0001694199358047" />
-      <entry key="M5" value="1.0717358729339235" />
-      <entry key="M10" value="2.0436955650807347" />
-      <entry key="M15" value="3.8494204180803955" />
-      <entry key="M30" value="10.368143511647606" />
-      <entry key="H1" value="23.055667817159208" />
-      <entry key="H2" value="40.33424631163356" />
-      <entry key="H4" value="56.15336611364156" />
-      <entry key="D1" value="76.01660699729553" />
-      <entry key="W1" value="80.26384216208339" />
+      <entry key="MS100" value="6.081708418677046E-49" />
+      <entry key="MS500" value="2.2740822676505345E-10" />
+      <entry key="S2" value="0.004036576443593341" />
+      <entry key="S5" value="0.1394774451040752" />
+      <entry key="S10" value="0.5355681235715127" />
+      <entry key="S30" value="1.5874247341482683" />
+      <entry key="S60" value="2.3761447540985374" />
+      <entry key="M2" value="3.461527389930622" />
+      <entry key="M5" value="6.282246853365103" />
+      <entry key="M10" value="10.526281523798383" />
+      <entry key="M15" value="13.84137705218375" />
+      <entry key="M30" value="21.82410136523327" />
+      <entry key="H1" value="35.423758813648455" />
+      <entry key="H2" value="54.58099621418039" />
+      <entry key="H4" value="73.14679123062768" />
+      <entry key="D1" value="97.66453876480657" />
+      <entry key="W1" value="103.05979701307565" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.244377969843699E-8" />
-      <entry key="MS500" value="0.02624160915450438" />
-      <entry key="S2" value="0.4024830688105609" />
-      <entry key="S5" value="0.6948627789460258" />
-      <entry key="S10" value="0.833835131979903" />
-      <entry key="S30" value="1.5024802379240365" />
-      <entry key="S60" value="5.090802714875311" />
-      <entry key="M2" value="12.466858880586422" />
-      <entry key="M5" value="26.368958425752304" />
-      <entry key="M10" value="51.24063717806974" />
-      <entry key="M15" value="80.66260580404278" />
-      <entry key="M30" value="178.69572713221146" />
-      <entry key="H1" value="366.0180178432571" />
-      <entry key="H2" value="607.1637439368477" />
-      <entry key="H4" value="817.7941931814063" />
-      <entry key="D1" value="1073.1570558868175" />
-      <entry key="W1" value="1126.7436313167652" />
+      <entry key="MS100" value="3.9713801740781665E-5" />
+      <entry key="MS500" value="0.1317614279661166" />
+      <entry key="S2" value="0.6065492705998471" />
+      <entry key="S5" value="1.0198349015098516" />
+      <entry key="S10" value="1.8238590242344666" />
+      <entry key="S30" value="4.0082289762210745" />
+      <entry key="S60" value="5.452747933785808" />
+      <entry key="M2" value="7.477055973182552" />
+      <entry key="M5" value="20.876242767093192" />
+      <entry key="M10" value="55.52845283617453" />
+      <entry key="M15" value="89.87727885549172" />
+      <entry key="M30" value="189.84173429308768" />
+      <entry key="H1" value="380.1679911660075" />
+      <entry key="H2" value="645.9779843756321" />
+      <entry key="H4" value="895.2934306334296" />
+      <entry key="D1" value="1214.847076731231" />
+      <entry key="W1" value="1283.9889818954975" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -710,15 +706,6 @@
   <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
-    <MESSAGE value="added a new icon" />
-    <MESSAGE value="feat: added new settings page" />
-    <MESSAGE value="fix: set icon to match" />
-    <MESSAGE value="added privacy &amp; security to settins main area" />
-    <MESSAGE value="fi: fixed privacy &amp; security not showing up" />
-    <MESSAGE value="added new privacy part" />
-    <MESSAGE value="warpped everything in a scroll viewer" />
-    <MESSAGE value="fix: fixed ScrollingViewer not scrolling" />
-    <MESSAGE value="added launchers logo" />
     <MESSAGE value="wrapped everything in ScrollViewer" />
     <MESSAGE value="changed accent color to be dynamic" />
     <MESSAGE value="added new selector" />
@@ -735,7 +722,16 @@
     <MESSAGE value="added dark overlay to buttons when hovered" />
     <MESSAGE value="addeed 2 new files for windows" />
     <MESSAGE value="added 2 new subdirectories to Views and ViewModels" />
-    <option name="LAST_COMMIT_MESSAGE" value="added 2 new subdirectories to Views and ViewModels" />
+    <MESSAGE value="added new file" />
+    <MESSAGE value="added new function to add new installation" />
+    <MESSAGE value="added new function to create new installation" />
+    <MESSAGE value="connected function to the &quot;create new&quot; button" />
+    <MESSAGE value="added new class to save installation settings" />
+    <MESSAGE value="added a window to create new instances" />
+    <MESSAGE value="added more settings to new instances" />
+    <MESSAGE value="added more folders and files for better navigation" />
+    <MESSAGE value="feat: user can now create new Minecraft instances" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: user can now create new Minecraft instances" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

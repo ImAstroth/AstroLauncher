@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.ComponentModel;
 using System.Diagnostics;
 using System.Linq;
@@ -15,11 +16,11 @@ namespace AstroLauncher.Utils.MinecraftControls;
 
 public class MinecraftActions
 {
-    private readonly System.Threading.SemaphoreSlim _loadLock = new(1, 1);
+    private readonly System.Threading.SemaphoreSlim LoadLock = new(1, 1);
     
-    public async Task LoadVersionsAsync(ComboBox versionsMenu)
+    public  async Task<List<string>> LoadVersionsAsync()
     {
-        await _loadLock.WaitAsync();
+        await LoadLock.WaitAsync();
 
         try
         {
@@ -28,25 +29,23 @@ public class MinecraftActions
 
             var allVersions = await launcher.GetAllVersionsAsync();
         
-            var releasesOnly = allVersions
+            return allVersions
                 .Where(v => v.Type == "release")
                 .Select(v => v.Name)
                 .ToList();
-        
-            versionsMenu.ItemsSource = releasesOnly;
-            versionsMenu.SelectedIndex = 0;
         }
         catch (Exception e)
         {
             Debug.WriteLine($"[Load Error]: {e.Message}");
+            return new List<string>();
         }
         finally
         {
-            _loadLock.Release();
+            LoadLock.Release();
         }
     }
 
-    public async Task LaunchMinecraftAsync(ComboBox versionsMenu, TextBox usernameBox)
+    public static async Task LaunchMinecraftAsync(ComboBox versionsMenu, TextBox usernameBox)
     {
         try 
         {
