@@ -104,59 +104,16 @@
         <Setter Property="Opacity" Value="1"/>
     </Style>
     
-    
-    <!-- panel width -->
+    <!-- panel -->
     <Style Selector="Border.NavPanel">
         <Setter Property="Width" Value="150"/>
         <Setter Property="Transitions">
             <Transitions>
-                <DoubleTransition Property="Width" Duration="0:0:0.25" Easing="CubicEaseOut"/>
+                <DoubleTransition Property="Width" Duration="0:0:0.2" Easing="CubicEaseOut"/>
             </Transitions>
         </Setter>
     </Style>
     <Style Selector="Border.NavPanel.Closed">
         <Setter Property="Width" Value="0"/>
-    </Style>
-
-    <!-- open: items slide in from the right after the panel -->
-    <Style Selector="Border.NavPanel:not(.Closed) ListBoxItem">
-        <Setter Property="RenderTransform" Value="none"/>
-        <Setter Property="Opacity" Value="1"/>
-        <Setter Property="Transitions">
-            <Transitions>
-                <TransformOperationsTransition Property="RenderTransform" Duration="0:0:0.3" Delay="0:0:0.2" Easing="CubicEaseOut"/>
-                <DoubleTransition Property="Opacity" Duration="0:0:0.3" Delay="0:0:0.2"/>
-            </Transitions>
-        </Setter>
-    </Style>
-
-    <!-- closed: pushed right and hidden -->
-    <Style Selector="Border.NavPanel.Closed ListBoxItem">
-        <Setter Property="RenderTransform" Value="translateX(40px)"/>
-        <Setter Property="Opacity" Value="0"/>
-        <Setter Property="Transitions">
-            <Transitions>
-                <TransformOperationsTransition Property="RenderTransform" Duration="0:0:0.15"/>
-                <DoubleTransition Property="Opacity" Duration="0:0:0.15"/>
-            </Transitions>
-        </Setter>
-    </Style>
-
-    <!-- stagger (open only) repeat per item +0.06s each -->
-    <Style Selector="Border.NavPanel:not(.Closed) ListBoxItem:nth-child(2)">
-        <Setter Property="Transitions">
-            <Transitions>
-                <TransformOperationsTransition Property="RenderTransform" Duration="0:0:0.3" Delay="0:0:0.26" Easing="CubicEaseOut"/>
-                <DoubleTransition Property="Opacity" Duration="0:0:0.3" Delay="0:0:0.26"/>
-            </Transitions>
-        </Setter>
-    </Style>
-    <Style Selector="Border.NavPanel:not(.Closed) ListBoxItem:nth-child(3)">
-        <Setter Property="Transitions">
-            <Transitions>
-                <TransformOperationsTransition Property="RenderTransform" Duration="0:0:0.3" Delay="0:0:0.32" Easing="CubicEaseOut"/>
-                <DoubleTransition Property="Opacity" Duration="0:0:0.3" Delay="0:0:0.32"/>
-            </Transitions>
-        </Setter>
     </Style>
 </Styles>
