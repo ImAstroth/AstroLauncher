@@ -18,8 +18,8 @@
     <StreamGeometry x:Key="PlusIcon">M5 12h14 M12 5v14</StreamGeometry>
     <StreamGeometry x:Key="SidebarToggleIcon">M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z M9 3v18</StreamGeometry>
     
-    <StreamGeometry x:Key="MinimizeIcon">M5 18h14</StreamGeometry>
-    <StreamGeometry x:Key="CloseIcon">M18 6 6 18 M6 6l12 12</StreamGeometry>
+    <StreamGeometry x:Key="MinimizeIcon">M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z M8 12h8</StreamGeometry>
+    <StreamGeometry x:Key="CloseIcon">M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z m15 9-6 6 m0-6 6 6</StreamGeometry>
     
     <!-- SETTINGS PAGE ICONS -->
     <StreamGeometry x:Key="PowerIcon">M12 2v10 M18.4 6.6a9 9 0 1 1-12.77.04</StreamGeometry>
