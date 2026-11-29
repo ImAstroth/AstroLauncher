@@ -41,7 +41,8 @@
                                         
                                         <StackPanel Name="ControlButtons"
                                                     Orientation="Horizontal"
-                                                    HorizontalAlignment="Right">
+                                                    HorizontalAlignment="Right"
+                                                    VerticalAlignment="Center">
                                 
                                                 <!-- Minimize button -->
                                                 <Button Content="-"
