@@ -39,6 +39,21 @@
                                                 </StackPanel> 
                                         </Button>
                                         
+                                        <StackPanel Name="ControlButtons"
+                                                    Orientation="Horizontal"
+                                                    HorizontalAlignment="Right">
+                                
+                                                <!-- Minimize button -->
+                                                <Button Content="-"
+                                                        Classes="Minimize ControlBtn"
+                                                        Click="OnMinimizeButtonClicked"/>
+                                
+                                                <!-- Close button -->
+                                                <Button Content="✕"
+                                                        Classes="Close ControlBtn"
+                                                        Click="OnCloseButtonClicked"/>
+                                        </StackPanel>
+                                        
                                         <TextBlock Grid.Column="0" 
                                                    Text="ASTRO LAUNCHER" 
                                                    VerticalAlignment="Center" HorizontalAlignment="Center"
