@@ -30,8 +30,14 @@
                                 
                                 <Grid Name="TopBar" Background="Transparent" 
                                       PointerPressed="SetupDrag">
-                                        <Button Content="☰" Command="{Binding ToggleNavCommand}"
-                                                HorizontalAlignment="Left" VerticalAlignment="Center" Margin="10,0,0,0"/>
+                                        <Button Command="{Binding ToggleNavCommand}"
+                                                HorizontalAlignment="Left" VerticalAlignment="Center" Margin="10,0,0,0"
+                                                Classes="BaseBtn">
+                                                
+                                                <StackPanel Orientation="Horizontal" Spacing="5">
+                                                        <Path Data="{StaticResource SidebarToggleIcon}" Classes="BaseIcon"/>
+                                                </StackPanel> 
+                                        </Button>
                                         
                                         <TextBlock Grid.Column="0" 
                                                    Text="ASTRO LAUNCHER" 
