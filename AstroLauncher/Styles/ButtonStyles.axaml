@@ -1,7 +1,25 @@
 <Styles xmlns="https://github.com/avaloniaui"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
     
-        <Style Selector="Button.BaseBtn">
+    <Style Selector="Button.ControlBtn">
+        <Setter Property="CornerRadius" Value="50"/>
+        <Setter Property="VerticalAlignment" Value="Top"/>
+        <Setter Property="Background" Value="Transparent"/>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="Opacity" Value="1"/>
+    </Style>
+
+    <Style Selector="Button.Close:pointerover /template/ ContentPresenter">
+        <Setter Property="Foreground" Value="Red"/>
+        <Setter Property="Background" Value="Transparent"/>
+    </Style>
+    
+    <Style Selector="Button.Minimize:pointerover /template/ ContentPresenter">
+        <Setter Property="Foreground" Value="Goldenrod"/>
+        <Setter Property="Background" Value="Transparent"/>
+    </Style>
+
+    <Style Selector="Button.BaseBtn">
         <Setter Property="Background" Value="{DynamicResource AccentColor}"/>
         <Setter Property="Foreground" Value="{DynamicResource TextPrimary}"/>
         <Setter Property="HorizontalContentAlignment" Value="Center"/>
@@ -15,6 +33,7 @@
                 <TransformOperationsTransition Property="RenderTransform" Duration="0:0:0.1" Easing="CubicEaseOut"/>
             </Transitions>
         </Setter>
+    
         <Setter Property="Template">
             <ControlTemplate>
                 <Panel>
