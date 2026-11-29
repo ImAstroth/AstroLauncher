@@ -9,8 +9,9 @@
         x:DataType="vm:MainWindowViewModel"
         
         WindowStartupLocation="CenterScreen"
-        ExtendClientAreaTitleBarHeightHint="45"
+        ExtendClientAreaTitleBarHeightHint="-1"
         ExtendClientAreaToDecorationsHint="True"
+        WindowDecorations="None"
         
         Background="{DynamicResource SurfaceMain}"
         Width="1000" Height="700"
