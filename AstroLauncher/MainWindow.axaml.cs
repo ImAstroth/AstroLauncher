@@ -11,9 +11,6 @@ namespace AstroLauncher;
 
 public partial class MainWindow : Window
 {
-    private readonly System.Threading.SemaphoreSlim _loadLock = new(1, 1);
-    
-    private readonly MinecraftActions _minecraftActions = new MinecraftActions();
     
     public MainWindow()
     {
@@ -48,11 +45,6 @@ public partial class MainWindow : Window
     //     await _minecraftActions.LaunchMinecraftAsync(VersionsMenu, UsernameBox);
     // }
     //
-    // protected override async void OnOpened(EventArgs e)
-    // {
-    //     base.OnOpened(e);
-    //     await _minecraftActions.LoadVersionsAsync(VersionsMenu);
-    // }
     //
     // public void OnLoginClicked(object sender, RoutedEventArgs e)
     // {
