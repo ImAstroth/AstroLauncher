@@ -46,14 +46,18 @@
                                                     VerticalAlignment="Center">
                                 
                                                 <!-- Minimize button -->
-                                                <Button Content="-"
-                                                        Classes="Minimize ControlBtn"
-                                                        Click="OnMinimizeButtonClicked"/>
+                                                <Button Classes="Minimize ControlBtn" Click="OnMinimizeButtonClicked">
+                                                        <StackPanel Orientation="Horizontal" Spacing="5">
+                                                                <Path Data="{StaticResource MinimizeIcon}" Classes="BaseIcon"/>
+                                                        </StackPanel>
+                                                </Button>
                                 
                                                 <!-- Close button -->
-                                                <Button Content="✕"
-                                                        Classes="Close ControlBtn"
-                                                        Click="OnCloseButtonClicked"/>
+                                                <Button Classes="Close ControlBtn" Click="OnCloseButtonClicked">
+                                                        <StackPanel Orientation="Horizontal" Spacing="5">
+                                                                <Path Data="{StaticResource CloseIcon}" Classes="BaseIcon"/>
+                                                        </StackPanel>
+                                                </Button>
                                         </StackPanel>
                                         
                                         <TextBlock Grid.Column="0" 
