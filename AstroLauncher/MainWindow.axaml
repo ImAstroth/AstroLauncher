@@ -28,10 +28,11 @@
                         <Border Grid.Row="0" BorderBrush="{DynamicResource SurfaceCard}"
                                 BorderThickness="0,0,0,2">
                                 
-                                <Grid Name="TopBar" 
-                                      Background="Transparent" 
+                                <Grid Name="TopBar" Background="Transparent" 
                                       PointerPressed="SetupDrag">
-
+                                        <Button Content="☰" Command="{Binding ToggleNavCommand}"
+                                                HorizontalAlignment="Left" VerticalAlignment="Center" Margin="10,0,0,0"/>
+                                        
                                         <TextBlock Grid.Column="0" 
                                                    Text="ASTRO LAUNCHER" 
                                                    VerticalAlignment="Center" HorizontalAlignment="Center"
@@ -48,7 +49,7 @@
                                         Classes="NavPanel" Classes.Closed="{Binding !IsNavOpened}"
                                         ClipToBounds="True">
                                         
-                                        <Grid RowDefinitions="*, Auto">
+                                        <Grid RowDefinitions="*, Auto" Width="148" HorizontalAlignment="Left">
                                                 <Grid.Resources>
                                                         <DataTemplate x:Key="NavTemplate" x:DataType="vm:ViewModelBase">
                                                                 <StackPanel Orientation="Horizontal" Spacing="12">
