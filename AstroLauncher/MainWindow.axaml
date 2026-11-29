@@ -43,20 +43,15 @@
                                         <StackPanel Name="ControlButtons"
                                                     Orientation="Horizontal"
                                                     HorizontalAlignment="Right"
-                                                    VerticalAlignment="Center">
-                                
-                                                <!-- Minimize button -->
+                                                    VerticalAlignment="Center"
+                                                    Spacing="4">
+
                                                 <Button Classes="Minimize ControlBtn" Click="OnMinimizeButtonClicked">
-                                                        <StackPanel Orientation="Horizontal" Spacing="5">
-                                                                <Path Data="{StaticResource MinimizeIcon}" Classes="BaseIcon"/>
-                                                        </StackPanel>
+                                                        <Path Data="{StaticResource MinimizeIcon}" Classes="BaseIcon"/>
                                                 </Button>
-                                
-                                                <!-- Close button -->
+
                                                 <Button Classes="Close ControlBtn" Click="OnCloseButtonClicked">
-                                                        <StackPanel Orientation="Horizontal" Spacing="5">
-                                                                <Path Data="{StaticResource CloseIcon}" Classes="BaseIcon"/>
-                                                        </StackPanel>
+                                                        <Path Data="{StaticResource CloseIcon}" Classes="BaseIcon"/>
                                                 </Button>
                                         </StackPanel>
                                         
