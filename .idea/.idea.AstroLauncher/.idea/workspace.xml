@@ -17,9 +17,7 @@
     <list default="true" id="2518758b-660a-4585-82c2-63a87ce1f6b7" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.AstroLauncher/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.AstroLauncher/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/AstroLauncher/MainWindow.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/MainWindow.axaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AstroLauncher/MainWindow.axaml.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/MainWindow.axaml.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/AstroLauncher/Styles/OtherStyles.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/Styles/OtherStyles.axaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AstroLauncher/ViewModels/MainWindowViewModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AstroLauncher/ViewModels/MainWindowViewModel.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -80,61 +78,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000006098170882" />
-      <entry key="S5" value="1.0101440749836905" />
-      <entry key="S10" value="1.3533299724766485" />
-      <entry key="S30" value="7.679732887940892" />
-      <entry key="S60" value="19.037026847389058" />
-      <entry key="M2" value="34.37148253132922" />
-      <entry key="M5" value="59.42031570219099" />
-      <entry key="M10" value="88.46692366050358" />
-      <entry key="M15" value="116.57183335930677" />
-      <entry key="M30" value="203.66689029201024" />
-      <entry key="H1" value="378.2335390924896" />
-      <entry key="H2" value="635.4246783844932" />
-      <entry key="H4" value="886.9358347357245" />
-      <entry key="D1" value="1219.8946871764356" />
-      <entry key="W1" value="1293.2204390830404" />
+      <entry key="MS100" value="3.315625236362852E-10" />
+      <entry key="MS500" value="0.012709049970814467" />
+      <entry key="S2" value="0.3357594708981136" />
+      <entry key="S5" value="0.6462660006002657" />
+      <entry key="S10" value="0.8039067113790416" />
+      <entry key="S30" value="0.9298264516805951" />
+      <entry key="S60" value="0.9648111346748606" />
+      <entry key="M2" value="1.0776076128247274" />
+      <entry key="M5" value="5.687522751204629" />
+      <entry key="M10" value="26.629669127328945" />
+      <entry key="M15" value="53.06982791508235" />
+      <entry key="M30" value="139.0315167430467" />
+      <entry key="H1" value="313.8985630813011" />
+      <entry key="H2" value="583.4092176569002" />
+      <entry key="H4" value="859.2651698118235" />
+      <entry key="D1" value="1238.6987406955284" />
+      <entry key="W1" value="1324.0625696611392" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.06792092890787861" />
-      <entry key="MS500" value="0.583983697306559" />
-      <entry key="S2" value="0.8741786204103732" />
-      <entry key="S5" value="0.9476327843629951" />
-      <entry key="S10" value="0.9736593415704237" />
-      <entry key="S30" value="1.1747001066351666" />
-      <entry key="S60" value="2.158440590115333" />
-      <entry key="M2" value="4.433736566287035" />
-      <entry key="M5" value="9.666979637418855" />
-      <entry key="M10" value="15.703873139935707" />
-      <entry key="M15" value="20.3743109062801" />
-      <entry key="M30" value="30.847158775880605" />
-      <entry key="H1" value="46.52014466532077" />
-      <entry key="H2" value="67.75742782739093" />
-      <entry key="H4" value="88.57641400506105" />
-      <entry key="D1" value="116.64483919260864" />
-      <entry key="W1" value="122.90595616981713" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000014388963" />
+      <entry key="S5" value="1.0004356244510224" />
+      <entry key="S10" value="1.02946248793295" />
+      <entry key="S30" value="1.4900770539264723" />
+      <entry key="S60" value="1.9899766458421668" />
+      <entry key="M2" value="2.4087956223352593" />
+      <entry key="M5" value="3.1692441606113104" />
+      <entry key="M10" value="6.267569485865585" />
+      <entry key="M15" value="10.35992498489747" />
+      <entry key="M30" value="21.90786671300557" />
+      <entry key="H1" value="39.83303271055391" />
+      <entry key="H2" value="63.78516780797683" />
+      <entry key="H4" value="87.55304238566931" />
+      <entry key="D1" value="120.29219476827609" />
+      <entry key="W1" value="127.70153059152778" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.2794081012638052" />
-      <entry key="MS500" value="0.928748982627286" />
-      <entry key="S2" value="1.564554023825628" />
-      <entry key="S5" value="1.8142677211207814" />
-      <entry key="S10" value="2.2513216911108413" />
-      <entry key="S30" value="8.81943907585213" />
-      <entry key="S60" value="21.15470511885767" />
-      <entry key="M2" value="38.75635321545617" />
-      <entry key="M5" value="69.03901722294265" />
-      <entry key="M10" value="104.12971332729263" />
-      <entry key="M15" value="136.91010723569445" />
-      <entry key="M30" value="234.4862697849695" />
-      <entry key="H1" value="424.7321705515097" />
-      <entry key="H2" value="703.1659804795037" />
-      <entry key="H4" value="975.5015018551691" />
-      <entry key="D1" value="1336.5371250019418" />
-      <entry key="W1" value="1416.1260326450288" />
+      <entry key="MS100" value="0.007546377736659716" />
+      <entry key="MS500" value="0.38739090588151254" />
+      <entry key="S2" value="1.1076603871698751" />
+      <entry key="S5" value="1.544703842138607" />
+      <entry key="S10" value="1.7773726031449306" />
+      <entry key="S30" value="2.3855506767084163" />
+      <entry key="S60" value="2.9292093366455285" />
+      <entry key="M2" value="3.47003418233829" />
+      <entry key="M5" value="8.846714641078016" />
+      <entry key="M10" value="32.8841904143884" />
+      <entry key="M15" value="63.413850542352115" />
+      <entry key="M30" value="160.92104213296767" />
+      <entry key="H1" value="353.71397214842943" />
+      <entry key="H2" value="647.1796525681352" />
+      <entry key="H4" value="946.8078297464676" />
+      <entry key="D1" value="1358.9885016918615" />
+      <entry key="W1" value="1451.763729662427" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -706,13 +704,6 @@
   <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
-    <MESSAGE value="changed accent color to be dynamic" />
-    <MESSAGE value="added new selector" />
-    <MESSAGE value="added accent color switcher" />
-    <MESSAGE value="added style for accent color switches" />
-    <MESSAGE value="changed margins of settings siderbar" />
-    <MESSAGE value="changed light colors to mirror dark" />
-    <MESSAGE value="added ring fading to border" />
     <MESSAGE value="added theme changing" />
     <MESSAGE value="added theme changing mehtod" />
     <MESSAGE value="added theme changing method" />
@@ -731,7 +722,14 @@
     <MESSAGE value="added more folders and files for better navigation" />
     <MESSAGE value="feat: user can now create new Minecraft instances" />
     <MESSAGE value="feat: versions are now loaded via CMllib" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: versions are now loaded via CMllib" />
+    <MESSAGE value="feat: added animations to the main navigation panel" />
+    <MESSAGE value="feat: added a navigation panel state toggle" />
+    <MESSAGE value="fix: removed some unused code" />
+    <MESSAGE value="added togglable navigation panel" />
+    <MESSAGE value="feat: added togglable sidebar" />
+    <MESSAGE value="feat: added a button to toggle sidebar" />
+    <MESSAGE value="fix: fixed naming missmatch" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix: fixed naming missmatch" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
