@@ -40,11 +40,13 @@
                                 </Grid>
                         </Border>
                         
-                        <Grid Grid.Row="1" ColumnDefinitions="150, *">
+                        <Grid Grid.Row="1" ColumnDefinitions="Auto, *">
                                 <!-- SIDEBAR -->
                                 <Border Grid.Column="0" BorderBrush="{DynamicResource SurfaceCard}"
                                         BorderThickness="0, 0, 2, 0" CornerRadius="0,20,20,0"
-                                        Margin="0,5,0,0">
+                                        Margin="0,5,0,0"
+                                        Classes="NavPanel" Classes.Closed="{Binding !IsNavOpened}"
+                                        ClipToBounds="True">
                                         
                                         <Grid RowDefinitions="*, Auto">
                                                 <Grid.Resources>
