@@ -17,6 +17,10 @@ public partial class MainWindowViewModel : ObservableObject
     [ObservableProperty] private ViewModelBase? _selectedBottomItem;
     [ObservableProperty] private ViewModelBase? _selectedTopItem;
 
+    [ObservableProperty] private bool _isNavOpened = true; // sidebar state
+
+    [RelayCommand] private void ToggleNav() => _isNavOpened = !_isNavOpened;
+    
     public ObservableCollection<ViewModelBase> TopCategories { get; } = new()
     {
         new HomeViewModel(),
