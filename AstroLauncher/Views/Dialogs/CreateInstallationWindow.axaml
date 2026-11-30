@@ -10,14 +10,51 @@
         CanResize="False"
         WindowStartupLocation="CenterOwner">
 
-    <DockPanel Margin="10">
-        <!-- Buttons pinned to the bottom -->
-        <StackPanel Orientation="Horizontal" DockPanel.Dock="Bottom"
-                    Spacing="8" HorizontalAlignment="Right" Margin="15,10">
-            <Button Classes="BaseBtn" Content="Cancel" Click="Cancel_Click"/>
-            <Button Classes="BaseBtn" Content="Create" Click="Create_Click"
-                    IsEnabled="{Binding CanCreate}"/>
-        </StackPanel>
+    <Border BorderBrush="{DynamicResource AccentColor}"
+            BorderThickness="2" CornerRadius="10" ClipToBounds="True">
+        
+        <Grid RowDefinitions="45, *">
+            <!-- CONTROL BUTTONS -->
+            <Grid RowDefinitions="45, *">
+                    <!-- TOPBAR -->        
+                    <Border Grid.Row="0" BorderBrush="{DynamicResource SurfaceCard}"
+                            BorderThickness="0,0,0,2">
+                            
+                            <Grid Name="TopBar" Background="Transparent" 
+                                  PointerPressed="SetupDrag">
+                                    
+                                    <StackPanel Name="ControlButtons"
+                                                Orientation="Horizontal"
+                                                HorizontalAlignment="Right"
+                                                VerticalAlignment="Center"
+                                                Spacing="4">
+
+                                            <Button Classes="Minimize ControlBtn" Click="OnMinimizeButtonClicked">
+                                                    <Path Data="{StaticResource MinimizeIcon}" Classes="BaseIcon"/>
+                                            </Button>
+
+                                            <Button Classes="Close ControlBtn" Click="OnCloseButtonClicked">
+                                                    <Path Data="{StaticResource CloseIcon}" Classes="BaseIcon"/>
+                                            </Button>
+                                    </StackPanel>
+                                    
+                                    <TextBlock Grid.Column="0" 
+                                               Text="NEW INSTANCE" 
+                                               VerticalAlignment="Center" HorizontalAlignment="Center"
+                                               Foreground="{DynamicResource TextPrimary}"
+                                               FontWeight="Bold"/>
+                            </Grid>
+                    </Border>
+                    
+                    <!-- MAIN PART -->
+                    <DockPanel Grid.Row="1" Margin="10">
+                            <!-- Buttons pinned to the bottom -->
+                            <StackPanel Orientation="Horizontal" DockPanel.Dock="Bottom"
+                                        Spacing="8" HorizontalAlignment="Right" Margin="15,10">
+                                    <Button Classes="BaseBtn" Content="Cancel" Click="Cancel_Click"/>
+                                    <Button Classes="BaseBtn" Content="Create" Click="Create_Click"
+                                            IsEnabled="{Binding CanCreate}"/>
+                            </StackPanel>
 
         
         <!-- MAIN SETTINGS -->
