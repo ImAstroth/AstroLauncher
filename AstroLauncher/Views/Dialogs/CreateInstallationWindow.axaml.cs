@@ -1,6 +1,8 @@
+using System;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 using AstroLauncher.ViewModels.Dialogs;
+using Avalonia.Input;
 
 namespace AstroLauncher.Views.Dialogs;
 
@@ -15,16 +17,6 @@ public partial class CreateInstallationWindow : Window
     private void SetupDrag(object? sender, PointerPressedEventArgs e)
     {
         BeginMoveDrag(e);
-    }
-    
-    private void OnMinimizeButtonClicked(object sender, RoutedEventArgs e)
-    {
-        WindowState = WindowState.Minimized;
-    }
-
-    private void OnCloseButtonClicked(object sender, RoutedEventArgs e)
-    {
-        Close();
     }
 
     public void OnResizePressed(object? sender, PointerPressedEventArgs e)
