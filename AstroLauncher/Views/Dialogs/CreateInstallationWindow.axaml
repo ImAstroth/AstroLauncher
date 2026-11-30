@@ -2,6 +2,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:controls="using:AstroLauncher.Controls"
         xmlns:vm="using:AstroLauncher.ViewModels.Dialogs"
+        
         x:Class="AstroLauncher.Views.Dialogs.CreateInstallationWindow"
         x:DataType="vm:CreateInstallationViewModel"
         x:CompileBindings="True"
@@ -27,21 +28,6 @@
                             <Grid Name="TopBar" Background="Transparent" 
                                   PointerPressed="SetupDrag">
                                     
-                                    <StackPanel Name="ControlButtons"
-                                                Orientation="Horizontal"
-                                                HorizontalAlignment="Right"
-                                                VerticalAlignment="Center"
-                                                Spacing="4">
-
-                                            <Button Classes="Minimize ControlBtn" Click="OnMinimizeButtonClicked">
-                                                    <Path Data="{StaticResource MinimizeIcon}" Classes="BaseIcon"/>
-                                            </Button>
-
-                                            <Button Classes="Close ControlBtn" Click="OnCloseButtonClicked">
-                                                    <Path Data="{StaticResource CloseIcon}" Classes="BaseIcon"/>
-                                            </Button>
-                                    </StackPanel>
-                                    
                                     <TextBlock Grid.Column="0" 
                                                Text="NEW INSTANCE" 
                                                VerticalAlignment="Center" HorizontalAlignment="Center"
@@ -61,33 +47,36 @@
                             </StackPanel>
 
         
-        <!-- MAIN SETTINGS -->
-        <Border Classes="InnerSurface">
-            <StackPanel>
-                <controls:SettingItem Header="Name" Description="How it appears in the launcher">
-                    <controls:SettingItem.ActionContent>
-                        <TextBox Width="180" PlaceholderText="My modpack" Text="{Binding Name}"/>
-                    </controls:SettingItem.ActionContent>
-                </controls:SettingItem>
+                            <!-- MAIN SETTINGS -->
+                            <Border Classes="InnerSurface">
+                                    <StackPanel>
+                                            <controls:SettingItem Header="Name" Description="How it appears in the launcher">
+                                                    <controls:SettingItem.ActionContent>
+                                                            <TextBox Width="180" PlaceholderText="My modpack" Text="{Binding Name}"/>
+                                                    </controls:SettingItem.ActionContent>
+                                            </controls:SettingItem>
             
-                <Border Classes="Divider" Height="3"/>
+                                            <Border Classes="Divider" Height="3"/>
 
-                <controls:SettingItem Header="Minecraft version" Description="Choose a Minecraft version">
-                    <controls:SettingItem.ActionContent>
-                        <ComboBox Width="180"
-                                  ItemsSource="{Binding Versions}"
-                                  SelectedItem="{Binding SelectedVersion}"/>
-                    </controls:SettingItem.ActionContent>
-                </controls:SettingItem>
+                                            <controls:SettingItem Header="Minecraft version" Description="Choose a Minecraft version">
+                                                    <controls:SettingItem.ActionContent>
+                                                            <ComboBox Width="180"
+                                                                      ItemsSource="{Binding Versions}"
+                                                                      SelectedItem="{Binding SelectedVersion}"/>
+                                                    </controls:SettingItem.ActionContent>
+                                            </controls:SettingItem>
             
-                <Border Classes="Divider" Height="3"/>
+                                            <Border Classes="Divider" Height="3"/>
 
-                <controls:SettingItem Header="Java arguments" Description="Optional">
-                    <controls:SettingItem.LowerContent>
-                        <TextBox Text="{Binding JavaArguments}"/>
-                    </controls:SettingItem.LowerContent>
-                </controls:SettingItem>
-            </StackPanel>
-        </Border>
-    </DockPanel>
+                                            <controls:SettingItem Header="Java arguments" Description="Optional">
+                                                    <controls:SettingItem.LowerContent>
+                                                            <TextBox Text="{Binding JavaArguments}"/>
+                                                    </controls:SettingItem.LowerContent>
+                                            </controls:SettingItem>
+                                    </StackPanel>
+                            </Border>
+                    </DockPanel>
+            </Grid>
+        </Grid>
+    </Border>
 </Window>
