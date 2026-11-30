@@ -5,10 +5,14 @@
         x:Class="AstroLauncher.Views.Dialogs.CreateInstallationWindow"
         x:DataType="vm:CreateInstallationViewModel"
         x:CompileBindings="True"
-        Title="New installation"
-        Width="480" Height="340"
-        CanResize="False"
-        WindowStartupLocation="CenterOwner">
+
+        Width="500" Height="400"
+        CanResize="True"
+        
+        WindowStartupLocation="CenterOwner"
+        ExtendClientAreaTitleBarHeightHint="-1"
+        ExtendClientAreaToDecorationsHint="True"
+        WindowDecorations="None">
 
     <Border BorderBrush="{DynamicResource AccentColor}"
             BorderThickness="2" CornerRadius="10" ClipToBounds="True">
