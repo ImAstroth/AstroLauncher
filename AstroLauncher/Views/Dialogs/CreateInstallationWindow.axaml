@@ -47,7 +47,7 @@
                             </StackPanel>
 
         
-                            <!-- MAIN SETTINGS -->
+                            <!-- SETTINGS -->
                             <Border Classes="InnerSurface">
                                     <StackPanel>
                                             <controls:SettingItem Header="Name" Description="How it appears in the launcher">
