@@ -43,7 +43,7 @@
                                             IsEnabled="{Binding CanCreate}"/>
                             </StackPanel>
 
-        
+
                             <!-- SETTINGS -->
                             <Border Classes="InnerSurface">
                                     <StackPanel>
