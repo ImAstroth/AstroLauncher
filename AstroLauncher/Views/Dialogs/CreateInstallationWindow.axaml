@@ -29,7 +29,7 @@
                                   PointerPressed="SetupDrag">
                                     
                                     <TextBlock Grid.Column="0" 
-                                               Text="NEW INSTANCE" 
+                                               Text="CREATE NEW INSTANCE" 
                                                VerticalAlignment="Center" HorizontalAlignment="Center"
                                                Foreground="{DynamicResource TextPrimary}"
                                                FontWeight="Bold"/>
