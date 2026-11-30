@@ -17,9 +17,7 @@
 
     <Border BorderBrush="{DynamicResource AccentColor}"
             BorderThickness="2" CornerRadius="10" ClipToBounds="True">
-        
-        <Grid RowDefinitions="45, *">
-            <!-- CONTROL BUTTONS -->
+
             <Grid RowDefinitions="45, *">
                     <!-- TOPBAR -->        
                     <Border Grid.Row="0" BorderBrush="{DynamicResource SurfaceCard}"
