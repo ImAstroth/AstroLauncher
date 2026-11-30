@@ -26,8 +26,7 @@
                             <Grid Name="TopBar" Background="Transparent" 
                                   PointerPressed="SetupDrag">
                                     
-                                    <TextBlock Grid.Column="0" 
-                                               Text="CREATE NEW INSTANCE" 
+                                    <TextBlock Text="CREATE NEW INSTANCE" 
                                                VerticalAlignment="Center" HorizontalAlignment="Center"
                                                Foreground="{DynamicResource TextPrimary}"
                                                FontWeight="Bold"/>
