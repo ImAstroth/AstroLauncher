@@ -31,9 +31,4 @@ public partial class InstancesViewModel : ViewModelBase
     {
         Managers.FolderBtnManager.OpenMinecraftFolder();
     }
-    
-    public void AddInstallation(NewInstallation data)
-    {
-        //TODO: create the instance, add it to collection, save it
-    }
 }
