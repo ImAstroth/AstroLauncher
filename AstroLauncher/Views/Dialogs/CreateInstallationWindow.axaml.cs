@@ -32,8 +32,8 @@ public partial class CreateInstallationWindow : Window
 
     private void Create_Click(object? sender, RoutedEventArgs e)
     {
-        if (DataContext is CreateInstallationViewModel { CanCreate: true } vm)
-            Close(vm.ToResult());
+        if (DataContext is CreateInstallationViewModel vm && vm.CanCreate)
+            Close(vm.BuildInstance());
     }
 
     private void Cancel_Click(object? sender, RoutedEventArgs e) => Close(null);
