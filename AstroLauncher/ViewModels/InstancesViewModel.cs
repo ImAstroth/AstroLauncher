@@ -1,3 +1,5 @@
+using System.Collections.ObjectModel;
+using AstroLauncher.Classes;
 using AstroLauncher.JSON;
 using Avalonia;
 using Avalonia.Controls;
@@ -10,6 +12,8 @@ namespace AstroLauncher.ViewModels;
 
 public partial class InstancesViewModel : ViewModelBase
 {
+    public ObservableCollection<Instance> Instances { get; } = new();
+
     public InstancesViewModel()
     {
         DisplayName = "Instances";
