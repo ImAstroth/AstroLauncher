@@ -47,7 +47,4 @@ public partial class CreateInstallationViewModel : ViewModelBase
         MinecraftVersion = SelectedVersion!,
         JavaArguments = JavaArguments
     };
-
-    public NewInstallation ToResult() =>
-        new(Name.Trim(), SelectedVersion!, JavaArguments.Trim());
 }
