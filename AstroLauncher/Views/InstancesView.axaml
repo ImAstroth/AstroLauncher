@@ -1,6 +1,7 @@
 <UserControl xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:viewModels="clr-namespace:AstroLauncher.ViewModels"
+             xmlns:models="clr-namespace:AstroLauncher.Classes"
              x:DataType="viewModels:InstancesViewModel"
              x:CompileBindings="True"
              x:Class="AstroLauncher.Views.InstancesView">
@@ -40,9 +41,18 @@
                 <ToggleButton Classes="SecondaryBtn" Content="Favorites (1)"/>
             </StackPanel>
                           
+            <!-- INSTANCE LIST -->
             <ScrollViewer Margin="0,10,0,0">
-                <ListBox Background="Transparent">
-                    <ListBoxItem Classes="BaseListBox InstanceItem"/>
+                <ListBox Background="Transparent" ItemsSource="{Binding Instances}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate x:DataType="models:Instance">
+                            <StackPanel Spacing="2">
+                                <TextBlock Text="{Binding Name}" FontWeight="Bold"/>
+                                <TextBlock Text="{Binding MinecraftVersion}"
+                                           Foreground="{DynamicResource TextSecondary}"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
                 </ListBox>
             </ScrollViewer>
         </StackPanel>
