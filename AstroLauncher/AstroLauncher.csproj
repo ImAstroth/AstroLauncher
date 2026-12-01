@@ -54,6 +54,10 @@
         <None Remove="Assets\Images\monitor-icon.png" />
 
         <None Remove="Assets\Images\search-icon.png" />
+
+        <None Remove="Assets\Images\default_instance_icon.svg" />
+
+        <AvaloniaResource Include="Assets\Images\default_instance_icon.svg" />
     </ItemGroup>
 
     <ItemGroup>
