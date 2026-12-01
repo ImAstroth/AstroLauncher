@@ -57,7 +57,7 @@
 
         <None Remove="Assets\Images\default_instance_icon.svg" />
 
-        <AvaloniaResource Include="Assets\Images\default_instance_icon.svg" />
+        <AvaloniaResource Include="Assets\Images\default_instance_icon.png" />
     </ItemGroup>
 
     <ItemGroup>
