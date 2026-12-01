@@ -1,5 +1,6 @@
 using System.Collections.ObjectModel;
 using System.Threading.Tasks;
+using AstroLauncher.Classes;
 using AstroLauncher.JSON;
 using CommunityToolkit.Mvvm.ComponentModel;
 using AstroLauncher.Utils.MinecraftControls;
@@ -12,12 +13,10 @@ public partial class CreateInstallationViewModel : ViewModelBase
     
     public ObservableCollection<string> Versions { get; } = new();
     
-    [ObservableProperty]
-    [NotifyPropertyChangedFor(nameof(CanCreate))]
+    [ObservableProperty, NotifyPropertyChangedFor(nameof(CanCreate))]
     private string _name = "";
 
-    [ObservableProperty]
-    [NotifyPropertyChangedFor(nameof(CanCreate))]
+    [ObservableProperty, NotifyPropertyChangedFor(nameof(CanCreate))]
     private string? _selectedVersion;
 
     [ObservableProperty]
@@ -41,6 +40,13 @@ public partial class CreateInstallationViewModel : ViewModelBase
     
     public bool CanCreate =>
         !string.IsNullOrWhiteSpace(Name) && SelectedVersion is not null;
+    
+    public Instance BuildInstance() => new()
+    {
+        Name = Name.Trim(),
+        MinecraftVersion = SelectedVersion!,
+        JavaArguments = JavaArguments
+    };
 
     public NewInstallation ToResult() =>
         new(Name.Trim(), SelectedVersion!, JavaArguments.Trim());
