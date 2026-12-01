@@ -37,7 +37,7 @@
             
             <!-- FILTER TOGGLE BUTTONS -->
             <StackPanel Orientation="Horizontal" Spacing="5">
-                <ToggleButton Classes="SecondaryBtn" Content="All (5)"/>
+                <ToggleButton Classes="SecondaryBtn" Content="{Binding Instances.Count, StringFormat='All ({0})'}"/>
                 <ToggleButton Classes="SecondaryBtn" Content="Favorites (1)"/>
             </StackPanel>
                           
