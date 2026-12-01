@@ -7,7 +7,7 @@
         x:DataType="vm:CreateInstallationViewModel"
         x:CompileBindings="True"
 
-        Width="550" Height="500"
+        Width="500" Height="400"
         CanResize="True"
         
         WindowStartupLocation="CenterOwner"
@@ -47,14 +47,6 @@
                             <!-- SETTINGS -->
                             <Border Classes="InnerSurface">
                                     <StackPanel>
-                                            <controls:SettingItem Header="Icon" Description="Choose an instance icon (OPTIONAL)">
-                                                    <controls:SettingItem.ActionContent>
-                                                            <Image Source="../../Assets/Images/default_instance_icon.svg">
-                                                                    
-                                                            </Image>
-                                                    </controls:SettingItem.ActionContent>
-                                            </controls:SettingItem>
-            
                                             <Border Classes="Divider" Height="3"/>
                                             
                                             <controls:SettingItem Header="Name" Description="How it appears in the launcher">
