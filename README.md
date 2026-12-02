@@ -11,7 +11,7 @@ AstroLauncher aims to provide a clean, intuitive and customizable experience for
 ## Features
 
 ### Implemented
-- **Modern UI** — A redesigned interface with dedicated Home, Instances, Discover and Settings pages.
+- **Modern UI** - A redesigned interface with dedicated Home, Instances, Discover and Settings pages.
 - **Minecraft Version Retrieval** — Retrieve available Minecraft versions from Mojang (legacy implementation).
 - **Minecraft Launching** — Launch Minecraft using the legacy implementation.
 - **User Settings** — Basic launcher settings and username persistence in the legacy version.
